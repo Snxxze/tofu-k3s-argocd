@@ -27,4 +27,4 @@ patches:
 
 images:
   - name: ghcr.io/snxxze/tofu-k3s-argocd-app
-    newTag: latest
+    newTag: sha-31bddc6
