@@ -1,0 +1,34 @@
+# OpenTofu / Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Secrets & local kubeconfig
+.env
+.env.*
+*.kubeconfig
+kubeconfig
+
+# Go
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+coverage.*
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
